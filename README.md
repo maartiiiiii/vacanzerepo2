@@ -12,8 +12,8 @@ La pagina contiene:
 - Un elenco delle principali attività del periodo natalizio.
 
 ## Tecnologie utilizzate
-- HTML5
-- CSS3
+- HTML
+- CSS
 
 ## Struttura dei file
 - `index.html`: contiene la struttura e lo stile della pagina web.
@@ -27,5 +27,3 @@ Durante lo sviluppo del progetto sono state effettuate le seguenti modifiche:
 4. Creazione della sezione "Le tradizioni di Natale".
 5. Inserimento di un elenco delle tradizioni natalizie.
 
-## Autore
-Progetto realizzato per esercitarsi con HTML, CSS e GitHub.
